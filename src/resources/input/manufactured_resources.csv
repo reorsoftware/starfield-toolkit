@@ -1,0 +1,33 @@
+﻿Manufacturing,,,,,,,,,,
+Item,Listed Rarity,"Outpost 
+Manuf. Tier",Builder,Material 1,Material 2,Material 3,Material 4,Material 5,Skill Req,Research Req
+Adaptive Frame,common,1,Simple Fab or Indy Bench,1 Iron,1 Aluminum,,,,,Manufacturing 1
+Aust Manifold,uncommon,1,Simple Fab or Indy Bench,2 Nickel,1 reactive gauge,2 iron,,,,Manufacturing 1
+Comm Relay,uncommon,1,Simple Fab or Indy Bench,1 Iso Magnet,1 Tau Grade Rheo,,,,,Manufacturing 1
+Iso Magnet,common,1,Simple Fab or Indy Bench,1 nickel,1 cobalt,,,,,Manufacturing 1
+Iso coolant,common,1,Simple Fab or Indy Bench,1 tetrafluoride,1 ionic liquid,,,,,Manufacturing 1
+Mag pressure tank,uncommon,1,Simple Fab or Indy Bench,1 nickel,2 aluminum,,,,,Manufacturing 1
+Monopropellant,uncommon,1,Simple Fab or Indy Bench,1 reactive gauge,1 mag pressure tank,2 alkanes,,,,Manufacturing 1
+Polytextile,uncommon,1,Simple Fab or Indy Bench,2 fiber,1 cosmetic,,,,,Manufacturing 1
+Reactive Gauge,common,1,Simple Fab or Indy Bench,2 aluminum,1 copper,,,,,Manufacturing 1
+Tau Grade Rheo,uncommon,1,Simple Fab or Indy Bench,1 Beryllium,1 Copper,,,,,Manufacturing 1
+Zero Wire,common,1,Simple Fab or Indy Bench,1 Silver,1 Copper,,,,,Manufacturing 1
+Control Rod,Exotic,2,Compound Fab,1 Aust manifold,1 isotopic coolant,3 dysprosium,,,Outpost Eng. 1,Manufacturing 2
+Drilling rig,Rare,2,Compound Fab,1 reactive gauge,3 tungsten,2 lubricant,,,Outpost Eng. 1,Manufacturing 2
+Molecular Sieve,Rare,2,Compound Fab,1 mag pressure tank,2 membrane,2 ionic liquid,,,Outpost Eng. 1,Manufacturing 2
+Nuclear fuel rod,Exotic,2,Compound Fab,1 semimetal wafer,3 uranium,2 solvent,,,Outpost Eng. 1,Manufacturing 2
+Paramag Conductor,Rare,2,Compound Fab,3 zero wire,1 neodymium,1 gold,,,Outpost Eng. 1,Manufacturing 2
+Positron Battery,Rare,2,Compound Fab,2 antimony,2 vanadium,1 tau grade rheo,,,Outpost Eng. 1,Manufacturing 2
+Semimetal wafer,Rare,2,Compound Fab,1 zero wire,2 antimony,2 gold,,,Outpost Eng. 1,Manufacturing 2
+Sterile Nanotubes,Exotic,2,Compound Fab,1 molecular sieve,2 vanadium,2 solvent,,,Outpost Eng. 1,Manufacturing 2
+Supercool Magnet,Rare,2,Compound Fab,1 isocent magnet,1 isotopic coolant,3 neodymium,,,Outpost Eng. 1,Manufacturing 2
+Zero-G Gimbal,Rare,2,Compound Fab,1 isocent magnet,2 lubricant,2 tantalum,,,Outpost Eng. 1,Manufacturing 2
+Aldum Drill Rig,,3,Multiplex Fab,1 drill rig,2 caesium,4 aldumite,1 microsec reg,,Outpost Eng. 2,Manufacturing 3
+Indicite Wafer,,3,Multiplex Fab,2 caesium,1 semimetal wafer,2 solvent,4 indicite,,Outpost Eng. 2,Manufacturing 3
+Microsec Regulator,Exotic,3,Multiplex Fab,1 supercool magnet,4 europium,2 lithium,1 tau grade rheo,,Outpost Eng. 2,Manufacturing 3
+Power Circuit,Exotic,3,Multiplex Fab,1 positron battery,4 palladium,2 polymer,1 paramag conductor,,Outpost Eng. 2,Manufacturing 3
+Rothicite Magnet,,3,Multiplex Fab,1 supercool magnet,1 semimetal wafer,2 lithium,4 rothicite,,Outpost Eng. 2,Manufacturing 3
+Subst Molec Sieve,Unique,3,Multiplex Fab,1 molecular sieve,2 sterile nanotube,2 biosuppressant,3 memory substrate,,Outpost Eng. 2,Manufacturing 3
+Tasine Supercond,,3,Multiplex Fab,2 palladium,4 tasine,2 polymer,1 paramag conductor,,Outpost Eng. 2,Manufacturing 3
+Veryl-Treat Manifold,,3,Multiplex Fab,4 veryl,2 lubricant,1 aust manifold,2 ytterbium,,Outpost Eng. 2,Manufacturing 3
+Vytinium Fuel Rod,,3,Multiplex Fab,2 plutonium,1 indicite wafer,1 nuclear fuel rod,4 vytinium,,Outpost Eng. 2,Manufacturing 3

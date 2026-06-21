@@ -1,0 +1,49 @@
+﻿SYMBOL,NAME,Rarity (Tier),Mass,Value,HEX
+Al,Aluminum,1,0.5,7,#334b49
+Be,Beryllium,2,0.5,12,#396663
+Nd,Neodymium,3,0.8,20,#6a9a99
+Eu,Europium,4,1,40,#a0cfce
+Ie,Indicite,5,2.3,108,#d7feff
+Ar,Argon,1,0.5,5,#234c66
+C6H6,Benzene,2,0.6,19,#2b5e80
+R-COO,Carbolic Acids,3,0.8,12,#3a7b9a
+Ne,Neon,4,0.5,16,#2ba1bf
+Vr,Veryl,5,0.9,40,#28d5e7
+Cl,Chlorine,1,0.5,5,#424959
+SiH3Cl,Chlorosilanes,2,0.6,14,#4e5d92
+Li,Lithium,3,0.5,14,#5a73cb
+Xe,Xenon,4,0.8,27,#8499ff
+Cs,Caesium,4,0.8,25,#8984ff
+Ad,Aludumite,5,1.9,84,#ba8cff
+Cu,Copper,1,0.6,10,#265548
+F,Fluorine,2,0.5,12,#307869
+XF4,Tetrafluorides,3,0.7,18,#38a089
+IL,Ioinic Liquids,4,0.8,23,#4cd6bb
+Au,Gold,3,0.8,24,#c69d4e
+Sb,Antimony,4,0.8,30,#dbc05c
+Fe,Iron,1,0.6,8,#753f39
+HNCN,Alkanes,2,0.6,13,#a24b54
+Ta,Tantalum,3,0.9,23,#bd5d5e
+Yb,Ytterbium,4,1.2,38,#d38167
+Rc,Rothicite,5,2.2,106,#fb9374
+Pb,Lead,1,0.7,10,#444f53
+W,Tungsten,2,0.7,16,#596c74
+Ti,Titanium,3,0.5,12,#698795
+Dy,Dysprosium,5,1.4,56,#73a2b7
+Ag,Silver,2,0.6,20,#7e736c
+Hg,Mercury,3,0.8,22,#ab9389
+Ni,Nickel,1,0.6,10,#5e4421
+Co,Cobalt,2,0.6,12,#33578c
+Pt,Platinum,3,0.8,24,#4871a7
+Pd,Palladium,4,0.7,25,#d3a338
+Tsn,Tasine,5,1.2,52,#eeee57
+U,Uranium,1,0.7,14,#49480e
+Ir,Iridium,2,0.7,14,#716d2a
+V,Vanadium,3,0.7,24,#8f8e33
+Pu,Plutonium,4,1.6,64,#b8b840
+Vy,Vytinium,5,2.5,116,#eeee57
+He-3,Helium-3,1,0.5,5,#7ab26c
+H2O,Water,1,0.5,4,#6da49e
+C6Hn,Benzene (Old),2,0.6,19,#2b5e80
+Fe2O3,Aqueous hematite,5,2.3,56,#ffffff
+Ct,Caelumite,5,0.23,264,#fe7f00

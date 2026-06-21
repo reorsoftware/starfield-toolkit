@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Aluminum",
+    "symbol": "Al",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.5,
+    "value": 7,
+    "colour": "#334b49"
+  },
+  {
+    "name": "Beryllium",
+    "symbol": "Be",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.5,
+    "value": 12,
+    "colour": "#396663"
+  },
+  {
+    "name": "Neodymium",
+    "symbol": "Nd",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.8,
+    "value": 20,
+    "colour": "#6a9a99"
+  },
+  {
+    "name": "Europium",
+    "symbol": "Eu",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 1,
+    "value": 40,
+    "colour": "#a0cfce"
+  },
+  {
+    "name": "Indicite",
+    "symbol": "Ie",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 2.3,
+    "value": 108,
+    "colour": "#d7feff"
+  },
+  {
+    "name": "Argon",
+    "symbol": "Ar",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.5,
+    "value": 5,
+    "colour": "#234c66"
+  },
+  {
+    "name": "Benzene",
+    "symbol": "C6H6",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.6,
+    "value": 19,
+    "colour": "#2b5e80"
+  },
+  {
+    "name": "Carbolic Acids",
+    "symbol": "R-COC",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.8,
+    "value": 12,
+    "colour": "#3a7b9a"
+  },
+  {
+    "name": "Neon",
+    "symbol": "Ne",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 0.5,
+    "value": 16,
+    "colour": "#2ba1bf"
+  },
+  {
+    "name": "Veryl",
+    "symbol": "Vr",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 0.9,
+    "value": 40,
+    "colour": "#28d5e7"
+  },
+  {
+    "name": "Chlorine",
+    "symbol": "Cl",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.5,
+    "value": 5,
+    "colour": "#424959"
+  },
+  {
+    "name": "Chlorosilanes",
+    "symbol": "SiH3Cl",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.6,
+    "value": 14,
+    "colour": "#4e5d92"
+  },
+  {
+    "name": "Lithium",
+    "symbol": "Li",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.5,
+    "value": 14,
+    "colour": "#5a73cb"
+  },
+  {
+    "name": "Xenon",
+    "symbol": "Xe",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 0.8,
+    "value": 27,
+    "colour": "#8499ff"
+  },
+  {
+    "name": "Caesium",
+    "symbol": "Cs",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 0.8,
+    "value": 25,
+    "colour": "#8984ff"
+  },
+  {
+    "name": "Aludumite",
+    "symbol": "Ad",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 1.9,
+    "value": 84,
+    "colour": "#ba8cff"
+  },
+  {
+    "name": "Copper",
+    "symbol": "Cu",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.6,
+    "value": 10,
+    "colour": "#265548"
+  },
+  {
+    "name": "Fluorine",
+    "symbol": "F",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.5,
+    "value": 12,
+    "colour": "#307869"
+  },
+  {
+    "name": "Tetrafluorides",
+    "symbol": "XF4",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.7,
+    "value": 18,
+    "colour": "#38a089"
+  },
+  {
+    "name": "Ionic Liquid",
+    "symbol": "IL",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 0.8,
+    "value": 23,
+    "colour": "#4cd6bb"
+  },
+  {
+    "name": "Gold",
+    "symbol": "Au",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.8,
+    "value": 24,
+    "colour": "#c69d4e"
+  },
+  {
+    "name": "Antimony",
+    "symbol": "Sb",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 0.8,
+    "value": 30,
+    "colour": "#dbc05c"
+  },
+  {
+    "name": "Iron",
+    "symbol": "Fe",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.6,
+    "value": 8,
+    "colour": "#753f39"
+  },
+  {
+    "name": "Alkanes",
+    "symbol": "HNCN",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.6,
+    "value": 13,
+    "colour": "#a24b54"
+  },
+  {
+    "name": "Tantalum",
+    "symbol": "Ta",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.9,
+    "value": 23,
+    "colour": "#bd5d5e"
+  },
+  {
+    "name": "Ytterbium",
+    "symbol": "Yb",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 1.2,
+    "value": 38,
+    "colour": "#d38167"
+  },
+  {
+    "name": "Rothicite",
+    "symbol": "Rc",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 2.2,
+    "value": 106,
+    "colour": "#fb9374"
+  },
+  {
+    "name": "Lead",
+    "symbol": "Pb",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.7,
+    "value": 10,
+    "colour": "#444f53"
+  },
+  {
+    "name": "Tungsten",
+    "symbol": "W",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.7,
+    "value": 16,
+    "colour": "#596c74"
+  },
+  {
+    "name": "Titanium",
+    "symbol": "Ti",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.5,
+    "value": 12,
+    "colour": "#698795"
+  },
+  {
+    "name": "Dysprosium",
+    "symbol": "Dy",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 1.4,
+    "value": 56,
+    "colour": "#73a2b7"
+  },
+  {
+    "name": "Silver",
+    "symbol": "Ag",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.6,
+    "value": 20,
+    "colour": "#7e736c"
+  },
+  {
+    "name": "Mercury",
+    "symbol": "Hg",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.8,
+    "value": 22,
+    "colour": "#ab9389"
+  },
+  {
+    "name": "Nickel",
+    "symbol": "Ni",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.6,
+    "value": 10,
+    "colour": "#5e4421"
+  },
+  {
+    "name": "Cobalt",
+    "symbol": "Co",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.6,
+    "value": 12,
+    "colour": "#33578c"
+  },
+  {
+    "name": "Platinum",
+    "symbol": "Pt",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.8,
+    "value": 24,
+    "colour": "#4871a7"
+  },
+  {
+    "name": "Palladium",
+    "symbol": "Pd",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 0.7,
+    "value": 25,
+    "colour": "#d3a338"
+  },
+  {
+    "name": "Tasine",
+    "symbol": "Tsn",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 1.2,
+    "value": 52,
+    "colour": "#eeee57"
+  },
+  {
+    "name": "Uranium",
+    "symbol": "U",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.7,
+    "value": 14,
+    "colour": "#49480e"
+  },
+  {
+    "name": "Iridium",
+    "symbol": "Ir",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.7,
+    "value": 14,
+    "colour": "#716d2a"
+  },
+  {
+    "name": "Vanadium",
+    "symbol": "V",
+    "type": "inorganic",
+    "rarity": "rare",
+    "mass": 0.7,
+    "value": 24,
+    "colour": "#8f8e33"
+  },
+  {
+    "name": "Plutonium",
+    "symbol": "Pu",
+    "type": "inorganic",
+    "rarity": "exotic",
+    "mass": 1.6,
+    "value": 64,
+    "colour": "#b8b840"
+  },
+  {
+    "name": "Vytinium",
+    "symbol": "Vy",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 2.5,
+    "value": 116,
+    "colour": "#eeee57"
+  },
+  {
+    "name": "Helium-3",
+    "symbol": "He-3",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.5,
+    "value": 5,
+    "colour": "#7ab26c"
+  },
+  {
+    "name": "Water",
+    "symbol": "H2O",
+    "type": "inorganic",
+    "rarity": "common",
+    "mass": 0.5,
+    "value": 4,
+    "colour": "#6da49e"
+  },
+  {
+    "name": "Benzene (Old)",
+    "symbol": "C6Hn",
+    "type": "inorganic",
+    "rarity": "uncommon",
+    "mass": 0.6,
+    "value": 19,
+    "colour": "#2b5e80"
+  },
+  {
+    "name": "Aqueous hematite",
+    "symbol": "Fe2O3",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 2.3,
+    "value": 56,
+    "colour": "#ffffff"
+  },
+  {
+    "name": "Caelumite",
+    "symbol": "Ct",
+    "type": "inorganic",
+    "rarity": "unique",
+    "mass": 0.23,
+    "value": 264,
+    "colour": "#fe7f00"
+  }
+]

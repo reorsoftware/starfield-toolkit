@@ -1,0 +1,3059 @@
+[
+  {
+    "item": "Solar Array",
+    "resources": [
+      {
+        "item": "Beryllium",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Copper",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "6",
+    "category": "Power"
+  },
+  {
+    "item": "Solar Dome",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Tau Grade Rheostat",
+        "count": "2"
+      }
+    ],
+    "power": "12",
+    "category": "Power"
+  },
+  {
+    "item": "Wind Turbine",
+    "resources": [
+      {
+        "item": "Cobalt",
+        "count": "2"
+      },
+      {
+        "item": "Nickel",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "5"
+      }
+    ],
+    "components": [],
+    "power": "6",
+    "category": "Power"
+  },
+  {
+    "item": "Wind Turbine - Advanced",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "5"
+      }
+    ],
+    "components": [
+      {
+        "item": "Isocentered Magnet",
+        "count": "2"
+      }
+    ],
+    "power": "14",
+    "category": "Power"
+  },
+  {
+    "item": "Fueled Generator",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Isocentered Magnet",
+        "count": "1"
+      },
+      {
+        "item": "Austenitic Manifold",
+        "count": "1"
+      },
+      {
+        "item": "Tau Grade Rheostat",
+        "count": "1"
+      }
+    ],
+    "power": "20",
+    "category": "Power"
+  },
+  {
+    "item": "Reactor",
+    "resources": [
+      {
+        "item": "Lead",
+        "count": "10"
+      }
+    ],
+    "components": [
+      {
+        "item": "Tau Grade Rheostat",
+        "count": "3"
+      },
+      {
+        "item": "Paramagnon Conductor",
+        "count": "4"
+      },
+      {
+        "item": "Adaptive Frame",
+        "count": "6"
+      },
+      {
+        "item": "Nuclear Fuel Rod",
+        "count": "8"
+      },
+      {
+        "item": "Supercooled Magnet",
+        "count": "5"
+      },
+      {
+        "item": "Control Rod",
+        "count": "3"
+      }
+    ],
+    "power": "30",
+    "category": "Power"
+  },
+  {
+    "item": "Reactor - Advanced",
+    "resources": [
+      {
+        "item": "Lead",
+        "count": "20"
+      }
+    ],
+    "components": [
+      {
+        "item": "Tasine Superconductor",
+        "count": "4"
+      },
+      {
+        "item": "Vytinium Fuel Rod",
+        "count": "8"
+      },
+      {
+        "item": "Adaptive Frame",
+        "count": "10"
+      },
+      {
+        "item": "Power Circuit",
+        "count": "3"
+      },
+      {
+        "item": "Rothicite Magnet",
+        "count": "5"
+      },
+      {
+        "item": "Control Rod",
+        "count": "5"
+      }
+    ],
+    "power": "100",
+    "category": "Power"
+  },
+  {
+    "item": "Powered Switch",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Copper",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Power"
+  },
+  {
+    "item": "Industrial Light",
+    "resources": [
+      {
+        "item": "Xenon",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "4"
+      },
+      {
+        "item": "Zero Wire",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Power"
+  },
+  {
+    "item": "Light Post",
+    "resources": [
+      {
+        "item": "Xenon",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Copper",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Power"
+  },
+  {
+    "item": "Industrial Wall Light",
+    "resources": [
+      {
+        "item": "Argon",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      },
+      {
+        "item": "Copper",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Power"
+  },
+  {
+    "item": "Extractor - Solid",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "5"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Tungsten",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "-5",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Solid - Commercial",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      },
+      {
+        "item": "Isotopic Coolant",
+        "count": "2"
+      },
+      {
+        "item": "Drilling Rig",
+        "count": "1"
+      }
+    ],
+    "power": "-10",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Solid - Industrial",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      },
+      {
+        "item": "Isotopic Coolant",
+        "count": "4"
+      },
+      {
+        "item": "Aldumite Drilling Rig",
+        "count": "1"
+      }
+    ],
+    "power": "-20",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Liquid",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "5"
+      },
+      {
+        "item": "Nickel",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "-5",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Liquid - Commercial",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      },
+      {
+        "item": "Molecular Sieve",
+        "count": "2"
+      },
+      {
+        "item": "Austenitic Manifold",
+        "count": "3"
+      }
+    ],
+    "power": "-10",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Liquid - Industrial",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      },
+      {
+        "item": "Substrate Molecule Sieve",
+        "count": "2"
+      },
+      {
+        "item": "Veryl-Treated Manifold",
+        "count": "3"
+      }
+    ],
+    "power": "-20",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Gas",
+    "resources": [
+      {
+        "item": "Copper",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "5"
+      },
+      {
+        "item": "Nickel",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "-5",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Gas - Commercial",
+    "resources": [
+      {
+        "item": "Vanadium",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      },
+      {
+        "item": "Molecular Sieve",
+        "count": "2"
+      },
+      {
+        "item": "Reactive Gauge",
+        "count": "2"
+      }
+    ],
+    "power": "-10",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Gas - Industrial",
+    "resources": [
+      {
+        "item": "Vanadium",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      },
+      {
+        "item": "Substrate Molecule Sieve",
+        "count": "2"
+      },
+      {
+        "item": "Reactive Gauge",
+        "count": "3"
+      }
+    ],
+    "power": "-20",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Atmospheric",
+    "resources": [
+      {
+        "item": "Benzene",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "5"
+      },
+      {
+        "item": "Membrane",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "-5",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Atmospheric - Commercial",
+    "resources": [
+      {
+        "item": "Tantalum",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      },
+      {
+        "item": "Semimetal Wafer",
+        "count": "2"
+      },
+      {
+        "item": "Austenitic Manifold",
+        "count": "1"
+      }
+    ],
+    "power": "-5",
+    "category": "Extractors"
+  },
+  {
+    "item": "Extractor - Atmospheric - Industrial",
+    "resources": [
+      {
+        "item": "Tantalum",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      },
+      {
+        "item": "Indicite Wafer",
+        "count": "2"
+      },
+      {
+        "item": "Austenitic Manifold",
+        "count": "2"
+      }
+    ],
+    "power": "-5",
+    "category": "Extractors"
+  },
+  {
+    "item": "Transfer Container",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "8"
+      },
+      {
+        "item": "Tungsten",
+        "count": "5"
+      },
+      {
+        "item": "Lubricant",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Solid",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "6"
+      },
+      {
+        "item": "Aluminum",
+        "count": "5"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Solid - Medium",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "10"
+      },
+      {
+        "item": "Aluminum",
+        "count": "8"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Solid - Large",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "20"
+      },
+      {
+        "item": "Aluminum",
+        "count": "16"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "10"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Liquid",
+    "resources": [
+      {
+        "item": "Nickel",
+        "count": "5"
+      },
+      {
+        "item": "Aluminum",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Liquid - Medium",
+    "resources": [
+      {
+        "item": "Nickel",
+        "count": "8"
+      },
+      {
+        "item": "Aluminum",
+        "count": "10"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Liquid - Large",
+    "resources": [
+      {
+        "item": "Nickel",
+        "count": "16"
+      },
+      {
+        "item": "Aluminum",
+        "count": "20"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "10"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Gas",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "5"
+      },
+      {
+        "item": "Copper",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Gas - Medium",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "8"
+      },
+      {
+        "item": "Copper",
+        "count": "10"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Storage - Gas - Large",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "16"
+      },
+      {
+        "item": "Copper",
+        "count": "20"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "10"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Warehouse - Small",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "6"
+      },
+      {
+        "item": "Titanium",
+        "count": "5"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Warehouse - Medium",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "10"
+      },
+      {
+        "item": "Titanium",
+        "count": "8"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Warehouse - Large",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "20"
+      },
+      {
+        "item": "Titanium",
+        "count": "16"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "10"
+      }
+    ],
+    "power": "",
+    "category": "Storage"
+  },
+  {
+    "item": "Simple Fabricator",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "4"
+      },
+      {
+        "item": "Sealant",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "8"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "3"
+      }
+    ],
+    "power": "-5",
+    "category": "Builders"
+  },
+  {
+    "item": "Compound Fabricator",
+    "resources": [
+      {
+        "item": "Tungsten",
+        "count": "8"
+      },
+      {
+        "item": "Adhesive",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "5"
+      },
+      {
+        "item": "Isotopic Coolant",
+        "count": "2"
+      }
+    ],
+    "power": "-8",
+    "category": "Builders"
+  },
+  {
+    "item": "Multiplex Fabricator",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "8"
+      },
+      {
+        "item": "Polymer",
+        "count": "8"
+      },
+      {
+        "item": "Lubricant",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Positron Battery",
+        "count": "3"
+      }
+    ],
+    "power": "-12",
+    "category": "Builders"
+  },
+  {
+    "item": "Animal Husbandry Facility",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "8"
+      },
+      {
+        "item": "Sealant",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      },
+      {
+        "item": "Reactive Gauge",
+        "count": "3"
+      }
+    ],
+    "power": "-3",
+    "category": "Builders"
+  },
+  {
+    "item": "Animal Husbandry Facility - Commercial",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "12"
+      },
+      {
+        "item": "Sealant",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "7"
+      },
+      {
+        "item": "Molecular Sieve",
+        "count": "2"
+      }
+    ],
+    "power": "-3",
+    "category": "Builders"
+  },
+  {
+    "item": "Animal Husbandry Facility - Industrial",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "16"
+      },
+      {
+        "item": "Sealant",
+        "count": "9"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "9"
+      },
+      {
+        "item": "Substrate Molecule Sieve",
+        "count": "2"
+      }
+    ],
+    "power": "-3",
+    "category": "Builders"
+  },
+  {
+    "item": "Greenhouse",
+    "resources": [
+      {
+        "item": "Fluorine",
+        "count": "4"
+      },
+      {
+        "item": "Sealant",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "5"
+      },
+      {
+        "item": "Reactive Gauge",
+        "count": "3"
+      }
+    ],
+    "power": "-3",
+    "category": "Builders"
+  },
+  {
+    "item": "Greenhouse - Commercial",
+    "resources": [
+      {
+        "item": "Fluorine",
+        "count": "8"
+      },
+      {
+        "item": "Sealant",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "7"
+      },
+      {
+        "item": "Molecular Sieve",
+        "count": "2"
+      }
+    ],
+    "power": "-3",
+    "category": "Builders"
+  },
+  {
+    "item": "Greenhouse - Industrial",
+    "resources": [
+      {
+        "item": "Fluorine",
+        "count": "12"
+      },
+      {
+        "item": "Sealant",
+        "count": "9"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "9"
+      },
+      {
+        "item": "Substrate Molecule Sieve",
+        "count": "2"
+      }
+    ],
+    "power": "-3",
+    "category": "Builders"
+  },
+  {
+    "item": "Outpost Airlock",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "3"
+      },
+      {
+        "item": "Lead",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Four Wall Hab",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "6"
+      },
+      {
+        "item": "Lead",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Four Wall Hab - Double",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "5"
+      },
+      {
+        "item": "Aluminum",
+        "count": "10"
+      },
+      {
+        "item": "Lead",
+        "count": "6"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hydroponic Hab A",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "6"
+      },
+      {
+        "item": "Iron",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hydroponic Hab B",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "6"
+      },
+      {
+        "item": "Iron",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Science Hab Small",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "6"
+      },
+      {
+        "item": "Lead",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Science Hab Flat Small",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "6"
+      },
+      {
+        "item": "Lead",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Military Hab",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Titanium",
+        "count": "6"
+      },
+      {
+        "item": "Lead",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hab Round",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "4"
+      },
+      {
+        "item": "Aluminum",
+        "count": "8"
+      },
+      {
+        "item": "Lead",
+        "count": "6"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hydroponic Hab Round",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "4"
+      },
+      {
+        "item": "Aluminum",
+        "count": "8"
+      },
+      {
+        "item": "Lead",
+        "count": "6"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Small Hex Hab",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "4"
+      },
+      {
+        "item": "Aluminum",
+        "count": "8"
+      },
+      {
+        "item": "Lead",
+        "count": "6"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Large Hex Hab",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "8"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Lead",
+        "count": "10"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hallway - Industrial",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Lead",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hallway - Military",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Lead",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hallway - Science",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Lead",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Hallway - Hydroponic",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Lead",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Watchtower",
+    "resources": [
+      {
+        "item": "Argon",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "10"
+      },
+      {
+        "item": "Iron",
+        "count": "16"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "12"
+      }
+    ],
+    "power": "",
+    "category": "Structures"
+  },
+  {
+    "item": "Industrial Workbench",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Crafting"
+  },
+  {
+    "item": "Cooking Station",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "4"
+      },
+      {
+        "item": "Alkanes",
+        "count": "3"
+      },
+      {
+        "item": "Copper",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Crafting"
+  },
+  {
+    "item": "Pharmaceutical Lab",
+    "resources": [
+      {
+        "item": "Chlorine",
+        "count": "4"
+      },
+      {
+        "item": "Iron",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Benzene",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Crafting"
+  },
+  {
+    "item": "Weapon Workbench",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "4"
+      },
+      {
+        "item": "Nickel",
+        "count": "2"
+      },
+      {
+        "item": "Sealant",
+        "count": "3"
+      },
+      {
+        "item": "Adhesive",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Crafting"
+  },
+  {
+    "item": "Spacesuit Workbench",
+    "resources": [
+      {
+        "item": "Cosmetic",
+        "count": "4"
+      },
+      {
+        "item": "Fiber",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Crafting"
+  },
+  {
+    "item": "Research Lab",
+    "resources": [
+      {
+        "item": "Beryllium",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Copper",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Crafting"
+  },
+  {
+    "item": "Ballistic Turret Mk I",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "4"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      },
+      {
+        "item": "Lead",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "-3",
+    "category": "Defense"
+  },
+  {
+    "item": "Ballistic Turret Mk II",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "4"
+      },
+      {
+        "item": "Adhesive",
+        "count": "2"
+      },
+      {
+        "item": "Tungsten",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "-4",
+    "category": "Defense"
+  },
+  {
+    "item": "Ballistic Turret Mk III",
+    "resources": [
+      {
+        "item": "Lubricant",
+        "count": "2"
+      },
+      {
+        "item": "Titanium",
+        "count": "6"
+      },
+      {
+        "item": "Tungsten",
+        "count": "5"
+      }
+    ],
+    "components": [
+      {
+        "item": "Microsecond Regulator",
+        "count": "1"
+      },
+      {
+        "item": "Zero Wire",
+        "count": "4"
+      }
+    ],
+    "power": "-5",
+    "category": "Defense"
+  },
+  {
+    "item": "Laser Turret Mk I",
+    "resources": [
+      {
+        "item": "Chlorine",
+        "count": "2"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Fluorine",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "-3",
+    "category": "Defense"
+  },
+  {
+    "item": "Laser Turret Mk II",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "4"
+      },
+      {
+        "item": "Iridium",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Tau Grade Rheostat",
+        "count": "1"
+      },
+      {
+        "item": "Paramagnon Conductor",
+        "count": "2"
+      }
+    ],
+    "power": "-5",
+    "category": "Defense"
+  },
+  {
+    "item": "Laser Turret Mk III",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "6"
+      },
+      {
+        "item": "Xenon",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Isotopic Coolant",
+        "count": "2"
+      },
+      {
+        "item": "Tasine Superconductor",
+        "count": "2"
+      }
+    ],
+    "power": "-8",
+    "category": "Defense"
+  },
+  {
+    "item": "Tick Turret Mk I",
+    "resources": [
+      {
+        "item": "Chlorine",
+        "count": "1"
+      },
+      {
+        "item": "Fluorine",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "-3",
+    "category": "Defense"
+  },
+  {
+    "item": "Sanitation Mini Bot",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Beryllium",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Garden Mini Bot",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Beryllium",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Security Mini Bot",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Beryllium",
+        "count": "3"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Engineering Robot",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "4"
+      },
+      {
+        "item": "Uranium",
+        "count": "2"
+      },
+      {
+        "item": "Polymer",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Positron Battery",
+        "count": "1"
+      },
+      {
+        "item": "Zero Wire",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Logistics Robot",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "4"
+      },
+      {
+        "item": "Uranium",
+        "count": "2"
+      },
+      {
+        "item": "Polymer",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Positron Battery",
+        "count": "1"
+      },
+      {
+        "item": "Zero Wire",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Power Management Robot",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "4"
+      },
+      {
+        "item": "Uranium",
+        "count": "2"
+      },
+      {
+        "item": "Polymer",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Positron Battery",
+        "count": "1"
+      },
+      {
+        "item": "Zero Wire",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Security Robot 01",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "4"
+      },
+      {
+        "item": "Uranium",
+        "count": "2"
+      },
+      {
+        "item": "Polymer",
+        "count": "4"
+      }
+    ],
+    "components": [
+      {
+        "item": "Positron Battery",
+        "count": "1"
+      },
+      {
+        "item": "Paramagnon Conductor",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Security Robot 02",
+    "resources": [
+      {
+        "item": "Titanium",
+        "count": "6"
+      },
+      {
+        "item": "Plutonium",
+        "count": "2"
+      },
+      {
+        "item": "Polymer",
+        "count": "5"
+      }
+    ],
+    "components": [
+      {
+        "item": "Microsecond Regulator",
+        "count": "1"
+      },
+      {
+        "item": "Paramagnon Conductor",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Robots"
+  },
+  {
+    "item": "Chair1",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Chair2",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Adhesive",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Couch",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Bench1",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Bench2",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Stool1",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Stool2",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Bed",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Bunk Bed",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "3"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Cot",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Sleeping Bag",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "1"
+      },
+      {
+        "item": "Fiber",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Futon",
+    "resources": [
+      {
+        "item": "Sealant",
+        "count": "1"
+      },
+      {
+        "item": "Fiber",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Table1",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Medical Table",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Coffee Table",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Table2",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Bar Table",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Side Table",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Wooden Desk",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Adhesive",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Desk",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Iron",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Office Desk Partition",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Cabinet",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Industrial Cabinet",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Wall Cabinet",
+    "resources": [
+      {
+        "item": "Nickel",
+        "count": "1"
+      },
+      {
+        "item": "Iron",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Shelf",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Supply Shelf",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Wall Shelf",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "1"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Refrigerator",
+    "resources": [
+      {
+        "item": "Fluorine",
+        "count": "1"
+      },
+      {
+        "item": "Iron",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Furniture"
+  },
+  {
+    "item": "Storage Box",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Storage Crate",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "4"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Flood Lamp - Handheld",
+    "resources": [
+      {
+        "item": "Argon",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Picture",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "1"
+      },
+      {
+        "item": "Pigment",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Poster",
+    "resources": [
+      {
+        "item": "Ornamental",
+        "count": "1"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Warning Sign",
+    "resources": [
+      {
+        "item": "Ornamental",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Dart Board",
+    "resources": [
+      {
+        "item": "Ornamental",
+        "count": "1"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Rug",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "2"
+      },
+      {
+        "item": "Ornamental",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Floor Mat",
+    "resources": [
+      {
+        "item": "Polymer",
+        "count": "1"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Utility Cart",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Hand Cart",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "1"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Storage Bin",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "1"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "White Board - Floor",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Diagnostic Machine",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Copper",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Desk Monitor",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "1"
+      },
+      {
+        "item": "Copper",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Coffee Maker 16 1",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "1"
+      },
+      {
+        "item": "Copper",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Portable Stove Top",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "1"
+      },
+      {
+        "item": "Alkanes",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Sink",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "1"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Toilet",
+    "resources": [
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Toilet Paper",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Towel Rack",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "1"
+      },
+      {
+        "item": "Aluminum",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Potted Plant",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "1"
+      },
+      {
+        "item": "Structural Material",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Hanging Plant",
+    "resources": [
+      {
+        "item": "Fiber",
+        "count": "1"
+      },
+      {
+        "item": "Structural Material",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Decorations"
+  },
+  {
+    "item": "Mannequin",
+    "resources": [
+      {
+        "item": "Polymer",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "2"
+      },
+      {
+        "item": "Adhesive",
+        "count": "2"
+      },
+      {
+        "item": "Pigment",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Displays"
+  },
+  {
+    "item": "Data Slate Display",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "1"
+      },
+      {
+        "item": "Adhesive",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Displays"
+  },
+  {
+    "item": "Display Case",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Displays"
+  },
+  {
+    "item": "Helmet Display",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Displays"
+  },
+  {
+    "item": "Weapon Rack",
+    "resources": [
+      {
+        "item": "Copper",
+        "count": "1"
+      },
+      {
+        "item": "Iron",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Displays"
+  },
+  {
+    "item": "Weapon Case",
+    "resources": [
+      {
+        "item": "Polymer",
+        "count": "1"
+      },
+      {
+        "item": "Titanium",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Displays"
+  },
+  {
+    "item": "Backpack Stand",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "2"
+      },
+      {
+        "item": "Structural Material",
+        "count": "1"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Displays"
+  },
+  {
+    "item": "Scan Booster",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Copper",
+        "count": "3"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "-3",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Scan Booster - Advanced",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "5"
+      }
+    ],
+    "components": [
+      {
+        "item": "Comm Relay",
+        "count": "1"
+      },
+      {
+        "item": "Zero Wire",
+        "count": "3"
+      },
+      {
+        "item": "Isocentered Magnet",
+        "count": "1"
+      }
+    ],
+    "power": "-6",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Scan Booster - Military Grade",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "6"
+      }
+    ],
+    "components": [
+      {
+        "item": "Comm Relay",
+        "count": "2"
+      },
+      {
+        "item": "Paramagnon Conductor",
+        "count": "1"
+      },
+      {
+        "item": "Supercooled Magnet",
+        "count": "1"
+      }
+    ],
+    "power": "-12",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Cargo Link",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "12"
+      },
+      {
+        "item": "Iron",
+        "count": "20"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Cargo Link - Inter-System",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "12"
+      },
+      {
+        "item": "Iron",
+        "count": "20"
+      }
+    ],
+    "components": [
+      {
+        "item": "Comm Relay",
+        "count": "1"
+      },
+      {
+        "item": "Reactive Gauge",
+        "count": "3"
+      }
+    ],
+    "power": "",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Crew Station",
+    "resources": [
+      {
+        "item": "Nickel",
+        "count": "3"
+      },
+      {
+        "item": "Aluminum",
+        "count": "5"
+      },
+      {
+        "item": "Iron",
+        "count": "2"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Landing Pad with Shipbuilder",
+    "resources": [
+      {
+        "item": "Iron",
+        "count": "30"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      }
+    ],
+    "components": [
+      {
+        "item": "Adaptive Frame",
+        "count": "18"
+      },
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Landing Pad - Small",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "8"
+      },
+      {
+        "item": "Iron",
+        "count": "20"
+      }
+    ],
+    "components": [],
+    "power": "",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Mission Board",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Constellation Mission Board",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Miscellaneous"
+  },
+  {
+    "item": "Self-Service Bounty Clearance",
+    "resources": [
+      {
+        "item": "Aluminum",
+        "count": "4"
+      },
+      {
+        "item": "Beryllium",
+        "count": "2"
+      }
+    ],
+    "components": [
+      {
+        "item": "Zero Wire",
+        "count": "2"
+      }
+    ],
+    "power": "",
+    "category": "Miscellaneous"
+  }
+]
