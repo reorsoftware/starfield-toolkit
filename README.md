@@ -46,4 +46,5 @@ Tasks are in a vague order of attack, although this is not strict.
 - :orange_circle: Change resource search to resource selection on the planet page
 - :red_circle: Add node selection to calculator
 - :green_circle: Add machine/workbench information to resources
-- :orange_circle: Add machine/workbench information to calculator 
+- :orange_circle: Add machine/workbench information to calculator
+- :red_circle: Automatically generate sharable transformed resource and crafting files at build-time 
