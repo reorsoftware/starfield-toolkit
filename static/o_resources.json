@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Adhesive",
+    "symbol": "Ah",
+    "type": "organic",
+    "rarity": "rare",
+    "mass": 0.5,
+    "value": 25,
+    "colour": "#aaaaaa"
+  },
+  {
+    "name": "Amino Acids",
+    "symbol": "AA",
+    "type": "organic",
+    "rarity": "rare",
+    "mass": 0.5,
+    "value": 10,
+    "colour": "#aaaaaa"
+  },
+  {
+    "name": "Analgesic",
+    "symbol": "Ae",
+    "type": "organic",
+    "rarity": "rare",
+    "mass": 0.5,
+    "value": 12,
+    "colour": "#aaaaaa"
+  },
+  {
+    "name": "Fiber",
+    "symbol": "Fi",
+    "type": "organic",
+    "rarity": "common",
+    "mass": 0.5,
+    "value": 4,
+    "colour": "#aaaaaa"
+  },
+  {
+    "name": "Hallucinogen",
+    "symbol": "Ha",
+    "type": "organic",
+    "rarity": "rare",
+    "mass": 0.5,
+    "value": 14,
+    "colour": "#aaaaaa"
+  },
+  {
+    "name": "Metabolic Agent",
+    "symbol": "MA",
+    "type": "organic",
+    "rarity": "common",
+    "mass": 0.5,
+    "value": 9,
+    "colour": "#aaaaaa"
+  }
+]

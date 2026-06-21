@@ -42,30 +42,27 @@
 			<p>
 				Feel free to use this data in your own projects. Available under the <a
 					target="_blank"
-					href="/data-licence.txt">MIT</a
+					href="/data-licence.txt">MIAAT</a
 				> licence.
 			</p>
 			<p class="mt-5 break-all">Data available:</p>
 			<ul class="list-none">
-				<li>
-					<a class="text-primary underline" href="/planets.json" target="_blank"
-						>planets.json</a
-					>
-					(<a class="text-primary underline" href="/planets.d.ts" target="_blank"
-						>planets.d.ts</a
-					>)
-				</li>
-				<li>
-					<a class="text-primary underline" href="/crafting.json" target="_blank"
-						>crafting.json</a
-					>
-				</li>
-				<li>
-					<a class="text-primary underline" href="/resources.json" target="_blank"
-					>resources.json</a
-					>
-				</li>
+				{@render item('planets')}
+				{@render item('i_resources')}
+				{@render item('m_resources')}
+				{@render item('o_resources')}
 			</ul>
 		</CardContent>
 	</Card>
 </div>
+
+{#snippet item(i)}
+	<li>
+		<a class="text-primary underline" href="/{i}.json" target="_blank"
+		>{i}.json</a
+		>
+		(<a class="text-primary underline" href="/{i}.d.ts" target="_blank"
+	>{i}.d.ts</a
+	>)
+	</li>
+{/snippet}
