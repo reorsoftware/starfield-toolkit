@@ -316,7 +316,7 @@
   },
   {
     "item": "aldumite drilling rig",
-    "rarity": null,
+    "rarity": 5,
     "outpost_machine": 3,
     "material1": "drilling rig",
     "material1_count": 1,
@@ -331,7 +331,7 @@
   },
   {
     "item": "indicite wafer",
-    "rarity": null,
+    "rarity": 5,
     "outpost_machine": 3,
     "material1": "caesium",
     "material1_count": 2,
@@ -376,7 +376,7 @@
   },
   {
     "item": "rothicite magnet",
-    "rarity": null,
+    "rarity": 5,
     "outpost_machine": 3,
     "material1": "supercooled magnet",
     "material1_count": 1,
@@ -406,7 +406,7 @@
   },
   {
     "item": "tasine superconductor",
-    "rarity": null,
+    "rarity": 5,
     "outpost_machine": 3,
     "material1": "palladium",
     "material1_count": 2,
@@ -421,7 +421,7 @@
   },
   {
     "item": "veryl-treated manifold",
-    "rarity": null,
+    "rarity": 5,
     "outpost_machine": 3,
     "material1": "veryl",
     "material1_count": 4,
@@ -436,7 +436,7 @@
   },
   {
     "item": "vytinium fuel rod",
-    "rarity": null,
+    "rarity": 5,
     "outpost_machine": 3,
     "material1": "plutonium",
     "material1_count": 2,
