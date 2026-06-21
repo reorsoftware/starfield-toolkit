@@ -28,7 +28,23 @@
 		<span class="font-mono text-primary">.json</span> files.
 	</p>
 </div>
-<Alert class="w-max">
+
+<Alert class="w-max mt-5" variant="destructive">
+	<AlertTitle>MISSING SOME ORGANIC DATA!</AlertTitle>
+	<AlertDescription>
+		<div>
+			This tool is missing a complete list of organic data. Feel free to contribute to increase our accuracy!
+			Check out "<span class="font-mono text-primary">o_resources.json</span>" on the <a href="/about">credits</a> page.
+		</div>
+		<div>
+			<Button href="https://github.com/reorsoftware/starfield-toolkit" target="_blank">
+				Contribute Organic Data
+				<ExternalLink /></Button
+			>
+		</div>
+	</AlertDescription>
+</Alert>
+<Alert class="w-max mt-5">
 	<AlertTitle>MORE DATA REQUIRED!</AlertTitle>
 	<AlertDescription>
 		<div>
@@ -36,9 +52,10 @@
 			data it uses, please open a PR on GitHub.
 		</div>
 		<div>
-			<Button href="">
-				<ExternalLink />
-				Help out</Button>
+			<Button href="https://github.com/reorsoftware/starfield-toolkit" target="_blank">
+				Help out
+				<ExternalLink /></Button
+			>
 		</div>
 	</AlertDescription>
 </Alert>
