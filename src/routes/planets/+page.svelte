@@ -95,7 +95,7 @@
 	<input type="text" bind:value={search} placeholder="Enter 1+ resource symbols..." />
 </div>
 
-<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-5 mt-5">
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-5 mt-5">
 	{#if loading}
 		Loading...
 	{:else}

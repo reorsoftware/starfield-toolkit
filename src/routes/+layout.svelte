@@ -46,7 +46,7 @@
 <svelte:head><link rel="icon" href={favicon} /></svelte:head>
 <div class="container mx-auto px-2">
 	<NavigationMenuRoot class="mb-5">
-		<NavigationMenuList>
+		<NavigationMenuList class="flex-wrap">
 			{#each routes as route (route.route)}
 				<NavigationMenuItem>
 					<NavigationMenuLink href={route.route} class="text-primary">{route.title}</NavigationMenuLink>
